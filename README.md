@@ -157,7 +157,6 @@ The application follows an input-processing-output architecture.
 
 ## Working Flow
 
-## Working Flow
 
 <img width="1536" height="1024" alt="Study Planning Workflow Infographic" src="https://github.com/user-attachments/assets/16b9f9c0-0706-4bc7-abe4-c4563d15e306" />
 
