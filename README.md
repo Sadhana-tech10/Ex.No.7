@@ -157,26 +157,10 @@ The application follows an input-processing-output architecture.
 
 ## Working Flow
 
-```mermaid
-flowchart TD
-    A[Student] --> B[Natural Language Input]
-    B --> C[Prompt Processing]
-    C --> D[ChatGPT / LLM]
-    D --> E[Task Identification]
-    E --> F[Academic Planning Modules]
-    F --> G[Deadline Risk Analysis]
-    F --> H[Assignment Breakdown]
-    F --> I[Workload Balancing]
-    F --> J[Study Scheduling]
-    G --> K[Response Generation]
-    H --> K
-    I --> K
-    J --> K
-    K --> L[Display Study Plan]
-    L --> M[Student Feedback]
-    M --> N[Preference Update]
-    N --> D
-```
+## Working Flow
+
+<img width="1536" height="1024" alt="Study Planning Workflow Infographic" src="https://github.com/user-attachments/assets/16b9f9c0-0706-4bc7-abe4-c4563d15e306" />
+
 
 ## Architecture Explanation
 
